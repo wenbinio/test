@@ -1,0 +1,14 @@
+  (dropped 1 tracers with non-finite positions)
+Pre-Rubin well-determined ETNOs (N=31): bias-corrected cluster centre varpi=63 deg, kappa=0.70, log-likelihood ratio vs uniform = 3.52 (2*dlnL = 7.0 for 2 extra parameters)
+
+Rubin-discovered a>250,q>30 (N=16), Rubin selection function:
+  Bayes factor (cluster model fitted above / no clustering) = 3.06   (ln = 1.12)
+  objects with varpi within +-45 deg of the cluster centre: observed 0; expected 0.36 with no clustering, 0.82 if the cluster is real
+  P(observe <= 0 | cluster real) = 0.440;  P(<= 0 | no cluster) = 0.695
+  Rubin bias: mean fraction of detectable orientations with varpi in the cluster window = 0.023
+
+Rubin-discovered a>150,q>30 (N=42), Rubin selection function:
+  Bayes factor (cluster model fitted above / no clustering) = 1.26   (ln = 0.23)
+  objects with varpi within +-45 deg of the cluster centre: observed 3; expected 1.54 with no clustering, 3.34 if the cluster is real
+  P(observe <= 3 | cluster real) = 0.572;  P(<= 3 | no cluster) = 0.930
+  Rubin bias: mean fraction of detectable orientations with varpi in the cluster window = 0.037

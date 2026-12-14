@@ -1,0 +1,104 @@
+  (dropped 1 tracers with non-finite positions)
+BB19-style sample: 90377 Sedna (2003 VB12), 474640 Alicanto (2004 VN112), 541132 Leleakuhonua (2015 TG387), 765047 (2013 RA109), (2010 GB174), (2012 VP113), (2013 FT28), (2013 SY99), (2014 SR349), (2014 WB556), (2015 RX245), (2016 SD106), (2017 OF201), (2018 VM35)
+
+### VALIDATION: a>230, q>42, discovered <=2018, all-survey discovery tracers <=2018
+  N objects = 14, tracers = 4682
+  observed mean varpi = 41 deg; bias-only expected mean varpi = 149 deg
+  joint (varpi+pole)   p = 0.0060
+  varpi only           p = 0.0089
+  pole only            p = 0.1032
+
+### RUBIN-ONLY: Rubin-discovered a>250, q>30; tracers = first Rubin detection of each distant object
+  N objects = 16, tracers = 2716
+  observed mean varpi = 273 deg; bias-only expected mean varpi = 239 deg
+  joint (varpi+pole)   p = 0.1930
+  varpi only           p = 0.2051
+  pole only            p = 0.2638
+
+### RUBIN-ONLY (effort-weighted: one tracer per object per month) a>250, q>30
+  N objects = 16, tracers = 7326
+  observed mean varpi = 273 deg; bias-only expected mean varpi = 234 deg
+  joint (varpi+pole)   p = 0.0807
+  varpi only           p = 0.0652
+  pole only            p = 0.2732
+  per object: name, a, q, i, varpi, Omega, arc(d), P(varpi within 45 deg of observed | bias only), bias mean varpi
+    (2025 LS2)     a=   505 q= 43.3 i= 12.6 varpi= 335.6 Om= 144.1 arc=  350  P45=0.31  biasmean=  250
+    (2025 MB352)   a=   276 q= 33.7 i= 13.8 varpi= 315.9 Om=   6.9 arc=   38  P45=0.32  biasmean=  246
+    (2025 MC403)   a=   864 q= 40.4 i=  2.9 varpi=  11.2 Om= 189.3 arc=   67  P45=0.16  biasmean=  229
+    (2025 NB560)   a=   351 q= 33.9 i=  9.2 varpi= 338.3 Om= 104.7 arc=   36  P45=0.33  biasmean=  259
+    (2026 BT17)    a=   253 q= 42.1 i= 24.4 varpi= 131.9 Om= 204.0 arc=   94  P45=0.16  biasmean=  231
+    (2026 ES123)   a=   363 q= 32.9 i= 14.4 varpi= 145.9 Om= 219.2 arc=   18  P45=0.22  biasmean=  242
+    (2026 EA124)   a=   400 q= 36.1 i= 26.0 varpi= 114.0 Om= 252.4 arc=   34  P45=0.08  biasmean=  238
+    (2026 EO125)   a=   289 q= 34.0 i= 17.1 varpi= 138.0 Om= 207.0 arc=   13  P45=0.19  biasmean=  244
+    (2026 EP142)   a=   359 q= 41.6 i= 11.4 varpi= 223.5 Om=  61.7 arc=   62  P45=0.78  biasmean=  226
+    (2026 EQ146)   a=   306 q= 39.5 i= 16.3 varpi= 293.1 Om= 129.4 arc=  120  P45=0.38  biasmean=  251
+    (2026 EW147)   a=   477 q= 42.2 i= 11.4 varpi= 300.1 Om= 163.2 arc=  111  P45=0.37  biasmean=  253
+    (2026 FD35)    a=   366 q= 31.8 i= 35.6 varpi= 251.5 Om= 232.0 arc=   27  P45=0.41  biasmean=  252
+    (2026 HW17)    a=   382 q= 31.5 i= 33.1 varpi= 272.8 Om= 276.2 arc=   83  P45=0.41  biasmean=  251
+    (2026 HP19)    a=   273 q= 44.6 i= 26.1 varpi= 245.8 Om= 343.7 arc=   29  P45=0.46  biasmean=  221
+    (2026 HZ21)    a=   474 q= 46.8 i= 23.1 varpi= 231.1 Om= 223.5 arc=   69  P45=0.63  biasmean=  215
+    (2025 OY736)   a=   312 q= 36.8 i= 11.3 varpi= 303.3 Om= 350.2 arc=   41  P45=0.31  biasmean=  241
+
+### RUBIN-ONLY: Rubin-discovered a>230, q>42; tracers = first Rubin detection of each distant object
+  N objects = 5, tracers = 2716
+  observed mean varpi = 262 deg; bias-only expected mean varpi = 232 deg
+  joint (varpi+pole)   p = 0.8295
+  varpi only           p = 0.7233
+  pole only            p = 0.6818
+
+### RUBIN-ONLY: Rubin-discovered a>150, q>30; tracers = first Rubin detection of each distant object
+  N objects = 42, tracers = 2716
+  observed mean varpi = 273 deg; bias-only expected mean varpi = 244 deg
+  joint (varpi+pole)   p = 0.3469
+  varpi only           p = 0.1435
+  pole only            p = 0.6550
+
+### RUBIN-ONLY: Rubin-discovered a>250, q>30, arc>=60 d; tracers = first Rubin detection of each distant object
+  N objects = 8, tracers = 2716
+  observed mean varpi = 282 deg; bias-only expected mean varpi = 236 deg
+  joint (varpi+pole)   p = 0.3472
+  varpi only           p = 0.3184
+  pole only            p = 0.3874
+
+### RUBIN-ONLY: Rubin-discovered a>150, q>30, arc>=60 d; tracers = first Rubin detection of each distant object
+  N objects = 17, tracers = 2716
+  observed mean varpi = 274 deg; bias-only expected mean varpi = 243 deg
+  joint (varpi+pole)   p = 0.3661
+  varpi only           p = 0.4024
+  pole only            p = 0.2594
+  (dropped 1 tracers with non-finite positions)
+
+### ALL SURVEYS, catalogue of Dec 2026: a>230, q>42; tracers = all discoveries
+  N objects = 24, tracers = 7713
+  observed mean varpi = 356 deg; bias-only expected mean varpi = 245 deg
+  joint (varpi+pole)   p = 0.4273
+  varpi only           p = 0.1638
+  pole only            p = 0.8527
+
+### ALL SURVEYS, catalogue of Dec 2026: a>250, q>30; tracers = all discoveries
+  N objects = 52, tracers = 7713
+  observed mean varpi = 338 deg; bias-only expected mean varpi = 243 deg
+  joint (varpi+pole)   p = 0.7856
+  varpi only           p = 0.4722
+  pole only            p = 0.8919
+
+### ALL SURVEYS, catalogue of Dec 2026: a>230, q>42, arc>365 d; tracers = all discoveries
+  N objects = 18, tracers = 7713
+  observed mean varpi = 27 deg; bias-only expected mean varpi = 239 deg
+  joint (varpi+pole)   p = 0.0160
+  varpi only           p = 0.0588
+  pole only            p = 0.0435
+
+### ALL SURVEYS, catalogue of Dec 2026: a>250, q>30, arc>365 d; tracers = all discoveries
+  N objects = 31, tracers = 7713
+  observed mean varpi = 56 deg; bias-only expected mean varpi = 238 deg
+  joint (varpi+pole)   p = 0.0085
+  varpi only           p = 0.0311
+  pole only            p = 0.0405
+
+### ALL SURVEYS, catalogue of Dec 2026: a>250, q>30, NOT Rubin; tracers = all discoveries
+  N objects = 36, tracers = 7713
+  observed mean varpi = 64 deg; bias-only expected mean varpi = 242 deg
+  joint (varpi+pole)   p = 0.1749
+  varpi only           p = 0.1012
+  pole only            p = 0.4522
